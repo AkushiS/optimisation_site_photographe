@@ -105,7 +105,7 @@ body {
 }
 .nav-pills .nav-link.active,
 .nav-pills .show > .nav-link {
-  color: #fff;
+  color: #000;
   background-color: #beb45a;
   border-radius: 0;
 }
@@ -203,6 +203,11 @@ body {
 #contact .container {
   display: flex;
 }
+
+#contact address a {
+  color: #000;
+}
+
 .picture.right::before {
   content: " ";
   background-color: #beb45a;
